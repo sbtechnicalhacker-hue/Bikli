@@ -1,0 +1,5 @@
+# Placeholder file to keep the sounds directory in git
+# Add your sound effect files here:
+# - correct.mp3 (sound for correct answer)
+# - incorrect.mp3 (sound for incorrect answer)
+# - complete.mp3 (sound for quiz completion)
